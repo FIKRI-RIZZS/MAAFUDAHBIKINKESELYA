@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dede Minta Maaf ke Teteh Silva 💗</title>
+    <style>
+        /* ========== GLOBAL STYLE ========== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Poppins', 'Comic Sans MS', cursive, sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ffb6c1 0%, #ff69b4 25%, #ff1493 50%, #ff85a2 75%, #ffb6c1 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 10s ease infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            position: relative;
+            cursor: default;
+        }
+
+        @keyframes gradientShift {
+            0% {
+                background-position: 0% 50%;
+            }
+            25% {
+                background-position: 100% 0%;
+            }
+            50% {
+                background-position: 100% 100%;
+            }
+            75% {
+                background-position: 0% 100%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        /* ========== FLOATING HEARTS BACKGROUND ========== */
+        .hearts-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .floating-heart {
+            position: absolute;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 24px;
+            animation: floatUp 8s linear infinite;
+            z-index: 1;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(110vh) scale(0) rotate(0deg);
+                opacity: 1;
+            }
+            50% {
+                transform: translateY(40vh) scale(1.5) rotate(180deg);
+                opacity: 0.8;
+            }
+            100% {
+                transform: translateY(-10vh) scale(0.3) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* ========== SPARKLES ========== */
+        .sparkle {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: white;
+            border-radius: 50%;
+            box-shadow: 0 0 15px 5px rgba(255, 255, 255, 0.9);
+            animation: sparkleFloat 3s ease-in-out infinite;
+            z-index: 1;
+        }
+
+        @keyframes sparkleFloat {
+            0%,
+            100% {
+                transform: translateY(0) scale(1);
+                opacity: 0;
+            }
+            50% {
+                transform: translateY(-40px) scale(2);
+                opacity: 1;
+            }
+        }
+
+        /* ========== MAIN CONTAINER ========== */
+        .main-container {
+            position: relative;
+            z-index: 10;
+            width: 90%;
+            max-width: 750px;
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 40px;
+            padding: 45px 35px;
+            box-shadow: 0 20px 60px rgba(255, 20, 147, 0.4),
+                0 0 80px rgba(255, 105, 180, 0.5),
+                inset 0 0 30px rgba(255, 255, 255, 0.4);
+            border: 2px solid rgba(255, 255, 255, 0.6);
+            text-align: center;
+            animation: containerPulse 3s ease-in-out infinite;
+            transform-style: preserve-3d;
+            perspective: 1000px;
+        }
+
+        @keyframes containerPulse {
+            0%,
+            100% {
+                box-shadow: 0 20px 60px rgba(255, 20, 147, 0.4), 0 0 80px rgba(255, 105, 180, 0.5);
+                transform: scale(1) translateY(0);
+            }
+            50% {
+                box-shadow: 0 25px 70px rgba(255, 20, 147, 0.7), 0 0 120px rgba(255, 105, 180, 0.8);
+                transform: scale(1.02) translateY(-5px);
+            }
+        }
+
+        /* ========== BUNNY / CUTE CHARACTER ========== */
+        .cute-character {
+            font-size: 90px;
+            animation: characterBounce 1.5s ease-in-out infinite;
+            display: inline-block;
+            margin-bottom: 15px;
+            filter: drop-shadow(0 10px 20px rgba(255, 20, 147, 0.6));
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .cute-character:hover {
+            animation: characterShake 0.5s ease-in-out;
+        }
+
+        @keyframes characterBounce {
+            0%,
+            100% {
+                transform: translateY(0) scale(1);
+            }
+            30% {
+                transform: translateY(-30px) scale(1.1);
+            }
+            50% {
+                transform: translateY(0) scale(1);
+            }
+            70% {
+                transform: translateY(-15px) scale(1.05);
+            }
+            90% {
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        @keyframes characterShake {
+            0%,
+            100% {
+                transform: rotate(0);
+            }
+            25% {
+                transform: rotate(-15deg) scale(1.2);
+            }
+            50% {
+                transform: rotate(15deg) scale(1.2);
+            }
+            75% {
+                transform: rotate(-10deg) scale(1.1);
+            }
+        }
+
+        /* ========== TITLE ========== */
+        .title {
+            font-size: 2.8em;
+            font-weight: 900;
+            color: white;
+            text-shadow: 3px 3px 0 #ff1493, 6px 6px 0 rgba(255, 20, 147, 0.4),
+                0 0 30px rgba(255, 255, 255, 0.8);
+            letter-spacing: 2px;
+            animation: titleGlow 2s ease-in-out infinite;
+            margin-bottom: 10px;
+        }
+
+        @keyframes titleGlow {
+            0%,
+            100% {
+                text-shadow: 3px 3px 0 #ff1493, 6px 6px 0 rgba(255, 20, 147, 0.4), 0 0 30px rgba(255, 255, 255, 0.8);
+            }
+            50% {
+                text-shadow: 3px 3px 0 #ff1493, 6px 6px 0 rgba(255, 20, 147, 0.4), 0 0 60px rgba(255, 255, 255, 1),
+                    0 0 90px rgba(255, 105, 180, 0.9);
+            }
+        }
+
+        .to-name {
+            font-size: 3.5em;
+            font-weight: 900;
+            background: linear-gradient(45deg, #fff, #ffe6f0, #fff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: none;
+            filter: drop-shadow(0 5px 15px rgba(255, 20, 147, 0.8));
+            animation: nameShine 3s linear infinite;
+            margin-bottom: 25px;
+        }
+
+        @keyframes nameShine {
+            0% {
+                filter: drop-shadow(0 5px 15px rgba(255, 20, 147, 0.8)) brightness(1);
+            }
+            50% {
+                filter: drop-shadow(0 5px 25px rgba(255, 20, 147, 1)) brightness(1.3);
+            }
+            100% {
+                filter: drop-shadow(0 5px 15px rgba(255, 20, 147, 0.8)) brightness(1);
+            }
+        }
+
+        /* ========== MESSAGE BOX ========== */
+        .message-box {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(10px);
+            border-radius: 30px;
+            padding: 35px 25px;
+            margin: 20px 0;
+            border: 3px dashed #ff69b4;
+            animation: messageBorder 4s linear infinite;
+            position: relative;
+            overflow: hidden;
+        }
+
+        @keyframes messageBorder {
+            0% {
+                border-color: #ff69b4;
+            }
+            33% {
+                border-color: #ff1493;
+            }
+            66% {
+                border-color: #ffb6c1;
+            }
+            100% {
+                border-color: #ff69b4;
+            }
+        }
+
+        .message-text {
+            font-size: 1.2em;
+            line-height: 2;
+            color: #a01040;
+            font-weight: 600;
+            text-align: left;
+            animation: fadeInUp 2s ease-out;
+            text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.7);
+        }
+
+        @keyframes fadeInUp {
+            0% {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #ffb6c1 0%, #ff69b4 100%);
+            color: white;
+            padding: 3px 12px;
+            border-radius: 50px;
+            font-weight: 800;
+            display: inline-block;
+            animation: highlightPop 2s ease-in-out infinite;
+        }
+
+        @keyframes highlightPop {
+            0%,
+            100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.08);
+                box-shadow: 0 0 20px #ff69b4;
+            }
+        }
+
+        /* ========== BUTTONS ========== */
+        .btn-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .btn {
+            padding: 16px 35px;
+            font-size: 1.2em;
+            font-weight: 800;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            letter-spacing: 1px;
+            transition: all 0.3s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+            position: relative;
+            overflow: hidden;
+            text-transform: uppercase;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-forgive {
+            background: linear-gradient(45deg, #ff1493, #ff69b4);
+            color: white;
+            animation: btnGlow 2s ease-in-out infinite;
+        }
+
+        @keyframes btnGlow {
+            0%,
+            100% {
+                box-shadow: 0 8px 25px rgba(255, 20, 147, 0.5);
+            }
+            50% {
+                box-shadow: 0 8px 40px rgba(255, 20, 147, 0.9), 0 0 60px rgba(255, 105, 180, 0.7);
+            }
+        }
+
+        .btn-forgive:hover {
+            transform: translateY(-5px) scale(1.1);
+            box-shadow: 0 15px 35px rgba(255, 20, 147, 0.8);
+            background: linear-gradient(45deg, #ff007f, #ff1493);
+        }
+
+        .btn-forgive:active {
+            transform: scale(0.95);
+        }
+
+        .btn-hug {
+            background: white;
+            color: #ff1493;
+            border: 3px solid #ff69b4;
+        }
+
+        .btn-hug:hover {
+            background: #fff0f5;
+            transform: translateY(-5px) scale(1.1);
+            box-shadow: 0 15px 35px rgba(255, 20, 147, 0.6);
+        }
+
+        .btn-hug:active {
+            transform: scale(0.95);
+        }
+
+        /* ========== RIPPLE EFFECT ========== */
+        .ripple {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.7);
+            transform: scale(0);
+            animation: rippleEffect 0.7s linear;
+            pointer-events: none;
+        }
+
+        @keyframes rippleEffect {
+            to {
+                transform: scale(5);
+                opacity: 0;
+            }
+        }
+
+        /* ========== POPUP MODAL ========== */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 100;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 0.4s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 30px;
+            padding: 40px;
+            text-align: center;
+            max-width: 500px;
+            width: 90%;
+            box-shadow: 0 20px 50px rgba(255, 20, 147, 0.7);
+            animation: popIn 0.5s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+            position: relative;
+        }
+
+        @keyframes popIn {
+            0% {
+                transform: scale(0) rotate(-10deg);
+                opacity: 0;
+            }
+            100% {
+                transform: scale(1) rotate(0);
+                opacity: 1;
+            }
+        }
+
+        .modal-emoji {
+            font-size: 100px;
+            animation: modalBounce 0.8s ease-in-out infinite;
+        }
+
+        @keyframes modalBounce {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-30px);
+            }
+        }
+
+        .modal-text {
+            font-size: 1.8em;
+            color: #ff1493;
+            font-weight: 900;
+            margin: 20px 0;
+        }
+
+        .close-btn {
+            background: #ff69b4;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-size: 1.1em;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .close-btn:hover {
+            background: #ff1493;
+            transform: scale(1.1);
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        /* ========== CONFETTI CANVAS ========== */
+        #confetti-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 200;
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 600px) {
+            .title {
+                font-size: 1.8em;
+            }
+            .to-name {
+                font-size: 2.5em;
+            }
+            .message-text {
+                font-size: 1em;
+                line-height: 1.7;
+            }
+            .btn {
+                padding: 14px 25px;
+                font-size: 1em;
+            }
+            .main-container {
+                padding: 30px 20px;
+                border-radius: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- FLOATING HEARTS -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- CONFETTI CANVAS -->
+    <canvas id="confetti-canvas" class="hidden"></canvas>
+
+    <!-- MAIN CONTAINER -->
+    <div class="main-container" id="mainContainer">
+        <!-- Cute Character -->
+        <div class="cute-character" id="cuteChar" title="Klik aku!">🥺</div>
+
+        <!-- Title -->
+        <h1 class="title">Dede Minta Maaf</h1>
+        <h1 class="to-name">Teteh Silva 💗</h1>
+
+        <!-- Message Box -->
+        <div class="message-box">
+            <p class="message-text">
+                <span class="highlight">Teteh Silva sayang...</span><br><br>
+                Dede bener-bener minta maaf dari lubuk hati yang paling dalam karena udah bikin Teteh kesel.
+                Dede sadar banget, sikap Dede kemarin itu salah besar dan nggak pantas. Dede egois, nggak mikirin
+                perasaan Teteh yang udah sabar banget ngadepin Dede selama ini. Teteh itu orang paling berharga
+                di hidup Dede, dan Dede nggak mau kehilangan Teteh cuma karena kebodohan Dede sendiri.<br><br>
+                Setiap kali inget wajah Teteh yang kecewa, hati Dede rasanya remuk. Dede janji, Dede akan berubah
+                jadi lebih baik. Dede nggak akan ngulangin kesalahan yang sama lagi. Dede pengen jadi cowok yang
+                selalu bikin Teteh bahagia, bukan bikin Teteh nangis. Maafin Dede ya Teh... Dede sayang banget
+                sama Teteh, lebih dari apapun di dunia ini. 🥺💗<br><br>
+                <span class="highlight">Teteh mau maafin Dede kan? Please... 🥺🙏💕</span>
+            </p>
+        </div>
+
+        <!-- Buttons -->
+        <div class="btn-container">
+            <button class="btn btn-forgive" id="btnForgive" onclick="forgiveDede()">
+                💖 Maafin Dede 💖
+            </button>
+            <button class="btn btn-hug" id="btnHug" onclick="sendHug()">
+                🤗 Peluk Dede 🤗
+            </button>
+        </div>
+    </div>
+
+    <!-- MODAL POPUP -->
+    <div class="modal-overlay hidden" id="modalOverlay">
+        <div class="modal-content">
+            <div class="modal-emoji" id="modalEmoji">🥹💗</div>
+            <p class="modal-text" id="modalText"></p>
+            <button class="close-btn" onclick="closeModal()">Tutup 🌸</button>
+        </div>
+    </div>
+
+    <script>
+        // ========== FLOATING HEARTS GENERATOR ==========
+        const heartsContainer = document.getElementById('heartsContainer');
+        const heartEmojis = ['💗', '💖', '💕', '💝', '💓', '🩷', '🌸', '💐', '🦩', '🎀', '💞', '💘'];
+
+        function createFloatingHeart() {
+            const heart = document.createElement('span');
+            heart.classList.add('floating-heart');
+            heart.textContent = heartEmojis[Math.floor(Math.random() * heartEmojis.length)];
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.fontSize = (Math.random() * 30 + 18) + 'px';
+            heart.style.animationDuration = (Math.random() * 8 + 6) + 's';
+            heart.style.animationDelay = Math.random() * 3 + 's';
+            heartsContainer.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 10000);
+        }
+
+        setInterval(createFloatingHeart, 600);
+        for (let i = 0; i < 12; i++) {
+            setTimeout(createFloatingHeart, i * 400);
+        }
+
+        // ========== SPARKLES AROUND CONTAINER ==========
+        function createSparkle() {
+            const sparkle = document.createElement('div');
+            sparkle.classList.add('sparkle');
+            sparkle.style.left = Math.random() * 100 + '%';
+            sparkle.style.top = Math.random() * 100 + '%';
+            sparkle.style.animationDelay = Math.random() * 2 + 's';
+            sparkle.style.animationDuration = (Math.random() * 3 + 2) + 's';
+            document.body.appendChild(sparkle);
+
+            setTimeout(() => {
+                sparkle.remove();
+            }, 4000);
+        }
+
+        setInterval(createSparkle, 800);
+        for (let i = 0; i < 15; i++) {
+            setTimeout(createSparkle, i * 300);
+        }
+
+        // ========== CUTE CHARACTER INTERACTION ==========
+        const cuteChar = document.getElementById('cuteChar');
+        const sadEmojis = ['🥺', '😢', '😭', '🥹', '😔', '💔'];
+        const happyEmojis = ['🥰', '😍', '🩷', '💗', '✨', '🌸'];
+        let clickCount = 0;
+
+        cuteChar.addEventListener('click', function() {
+            clickCount++;
+            if (clickCount <= 5) {
+                this.textContent = sadEmojis[Math.floor(Math.random() * sadEmojis.length)];
+                this.style.transform = 'scale(1.3)';
+                setTimeout(() => {
+                    this.style.transform = 'scale(1)';
+                }, 200);
+                // Create tear drops
+                for (let i = 0; i < 3; i++) {
+                    createTearDrop();
+                }
+            } else {
+                this.textContent = happyEmojis[Math.floor(Math.random() * happyEmojis.length)];
+                clickCount = 0;
+            }
+        });
+
+        function createTearDrop() {
+            const tear = document.createElement('span');
+            tear.textContent = '💧';
+            tear.style.cssText = `
+                position: fixed;
+                font-size: 20px;
+                pointer-events: none;
+                z-index: 300;
+                left: ${50 + (Math.random() - 0.5) * 30}%;
+                top: 30%;
+                animation: tearFall 1.5s ease-in forwards;
+     
